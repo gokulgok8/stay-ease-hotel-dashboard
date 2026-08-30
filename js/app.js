@@ -80,36 +80,8 @@ class StayEaseApp {
         const view = item.getAttribute('data-view');
         this.navigate(view);
         window.location.hash = view;
-        this.toggleMobileSidebar(false);
       });
     });
-  }
-
-  toggleMobileSidebar(isOpen) {
-    const sidebar = document.getElementById('sidebar');
-    const backdrop = document.getElementById('sidebarBackdrop');
-    if (sidebar) {
-      if (typeof isOpen === 'boolean') {
-        if (isOpen) {
-          sidebar.classList.add('mobile-open');
-        } else {
-          sidebar.classList.remove('mobile-open');
-        }
-      } else {
-        sidebar.classList.toggle('mobile-open');
-      }
-    }
-    if (backdrop) {
-      if (typeof isOpen === 'boolean') {
-        if (isOpen) {
-          backdrop.classList.add('active');
-        } else {
-          backdrop.classList.remove('active');
-        }
-      } else {
-        backdrop.classList.toggle('active');
-      }
-    }
   }
 
   navigate(viewName) {
