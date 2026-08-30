@@ -1,0 +1,14 @@
+# Node / Package Manager
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment & Private Keys
+.env
+.env.local

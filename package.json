@@ -1,0 +1,22 @@
+{
+  "name": "stayease-hotel-dashboard",
+  "version": "1.5.0",
+  "description": "StayEase - AI-Integrated Modern Luxury Hotel Management Dashboard Web App",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "test": "node tests/test_suite.js"
+  },
+  "keywords": [
+    "hotel-management",
+    "dashboard",
+    "ai-copilot",
+    "llm",
+    "gemini-api",
+    "document-analyzer",
+    "ocr",
+    "luxury-hospitality"
+  ],
+  "author": "StayEase Engineering Team",
+  "license": "MIT"
+}
